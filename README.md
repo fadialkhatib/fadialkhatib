@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Fadi 👋
 
-<!--
-**fadialkhatib/fadialkhatib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Laravel Backend Developer**
 
-Here are some ideas to get you started:
+🔭 I'm currently working on mastering Laravel and API design
+🌱 Learning: System Design, UI/UX Fundamentals
+🎯 Goal: Become a remote-ready backend engineer
+📫 Reach me: fadialkhatibfb@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Backend:** Laravel, PHP, RESTful APIs
+- **Database:** MySQL
+- **Tools:** Git, Postman, Composer, docker
+
+## 🔗 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/fadi-alkhatib-7a5a63272/
+
+## 💬 Open to:
+- Remote backend opportunities
+- Freelance Laravel projects
